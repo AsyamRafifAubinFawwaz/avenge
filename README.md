@@ -80,25 +80,32 @@ Website profil resmi game aksi fantasi pixel-art **AVENGE**, dilengkapi portal b
 <table align="center">
   <tr>
     <td align="center">
-      <a href="https://github.com/AsyamRafifAubinFawwaz">
-        <img src="https://github.com/AsyamRafifAubinFawwaz.png?size=100" width="90" alt="Asyam Rafif Aubin Fawwaz" /><br />
-        <sub><b>Asyam Rafif Aubin Fawwaz</b></sub>
-      </a><br />
-      <sub>Code & Web Developer</sub>
-    </td>
-    <td align="center">
       <a href="https://github.com/hanNajib">
         <img src="https://github.com/hanNajib.png?size=100" width="90" alt="Ahmad Royhan Najib" /><br />
         <sub><b>Ahmad Royhan Najib</b></sub>
       </a><br />
-      <sub>Developer</sub>
+      <sub>Frontend Developer & Mascot Artist</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/RAFIF-RF10">
-        <img src="https://github.com/RAFIF-RF10.png?size=100" width="90" alt="RAFIF-RF10" /><br />
-        <sub><b>RAFIF-RF10</b></sub>
+      <a href="https://github.com/AsyamRafifAubinFawwaz">
+        <img src="https://github.com/AsyamRafifAubinFawwaz.png?size=100" width="90" alt="Asyam Rafif Aubin Fawwaz" /><br />
+        <sub><b>Asyam Rafif Aubin Fawwaz</b></sub>
       </a><br />
-      <sub>Developer</sub>
+      <sub>Project Manager & Frontend Developer</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Shevadzikra">
+        <img src="https://github.com/Shevadzikra.png?size=100" width="90" alt="Shevadzikra Ihsan Aimanullah" /><br />
+        <sub><b>Shevadzikra Ihsan Aimanullah</b></sub>
+      </a><br />
+      <sub>Technical Writer & Frontend Developer</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/ImGathan">
+        <img src="https://github.com/ImGathan.png?size=100" width="90" alt="Gathan Fairuz Izzuddin" /><br />
+        <sub><b>Gathan Fairuz Izzuddin</b></sub>
+      </a><br />
+      <sub>UI/UX Designer & Multimedia Designer</sub>
     </td>
   </tr>
 </table>
